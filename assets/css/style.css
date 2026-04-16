@@ -1,0 +1,493 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: bodoni;
+    src: url(/Potensi-Lokal/assets/font/Bodoni\ MT\ Poster\ Compressed.ttf);
+}
+
+*{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container{
+    background-color: white;
+}
+
+header{
+    width: 100%;
+    height: 50px;
+    position:fixed;
+    /* top: 0;
+    left: 0; */
+    background-color: transparent;
+    z-index: 99999;
+}
+
+.content{
+    width: 100%;
+}
+
+#konten_1{
+    width: 100%;
+    height: calc(120vh - 100px);
+    background: #1C1C1C;
+    background: linear-gradient(197deg,#1C1C1C 20%, #6a6868 190%);
+}
+
+#konten_2{
+    width: 100%;
+    height: calc(120vh - 100px);
+    background-color: #9F8E8E;
+}
+
+#konten_3{
+    width: 100%;
+    height: calc(120vh - 100px);
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    background-color: #d33939;
+}
+
+.section-split{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+.half{
+    width: 50%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.left-half{
+    background-color: #1C1C1C;
+}
+
+.right-half{
+    background-color: #0B0909;
+}
+
+.half-content{
+    max-width: 520px;
+    color: white;
+}
+
+.half-content h2{
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 20rem;
+}
+
+/* .half-content p{
+    font-size: 1rem;
+    line-height: 1.8;
+} */
+
+#konten_4{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #9F8E8E;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+footer{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(53, 48, 48);
+}
+
+.link_kata{
+    color: white;
+    transition: color .4s;
+    /* hover nya */
+}
+
+.gambar{
+    width: 30%;
+}
+
+.gambarKiri{
+     float: left;
+     position:relative;
+     top: 340px;
+     /* right: 35px;
+     transform: rotate(-15deg); */
+}
+
+.gambarInti {
+  display: block;
+  position: relative;
+  top: 260px;
+  margin-left: auto;
+  margin-right: auto;
+  /* hp  */
+  width: 30%;     
+  min-width: 200px; 
+  max-width: 600px;  
+  height: auto;     
+  filter: drop-shadow(0 15px 15px rgba(0,0,0,0.7));
+  transition: transform 0.8s ease;
+}
+
+.gambarInti:hover {
+  filter: drop-shadow(0 15px 15px rgba(0,0,0,0.7));
+  transform: scale(1.05);
+  transition: all 0.8s ease;
+}
+
+
+.gambarKanan{
+    float: right;
+    position:relative;
+    top: 180px;
+ 
+}
+
+.link_kata, .judul, a{
+    text-decoration: none;
+    color: white;
+}
+
+.judul{
+    padding-left: 10px;
+    font-size: 20px;
+}
+
+.art-grid {
+    display: grid;
+    max-height: 800px;
+    /* lebar */
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 15px;
+    grid-auto-flow: dense; /* celah ksong */
+}
+
+.art-item {
+    background-color: #ccc; 
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+}
+
+.art-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.art-item.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.art-item.wide {
+    grid-column: span 2;
+}
+
+.art-item.tall {
+    grid-row: span 2;
+}
+
+    .judul_awal{
+        position: absolute;
+        color: white;
+        font-family: bodoni;
+        font-weight: 200;
+        font-size: 110px;
+        left: 25% ;
+        top: 30vh;
+        display: inline-block;
+        transition: transform 0.8s ease;
+    }
+
+    .judul_awal:hover{
+        transform: scale(1.4);
+    }
+
+  .nav_list{
+        column-gap: 3.5rem;
+        display: flex;
+        list-style: none;
+    }
+
+    .nav{
+    position: relative;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 40px;
+   }
+
+.nav i{
+    position: absolute;
+    left: 2%;
+    bottom: 16px;
+}
+
+.kontenIsi4{
+    display: flex;
+    justify-content: right;
+    min-height: 105vh;
+}
+.gambar4{
+    width: 800px;
+    min-height: 105vh;
+    margin: 0;
+}
+
+.katakata{
+    position: relative;
+    right: 28%;
+    color: white;
+}
+
+.detail{
+    margin: 0;
+}
+
+/* Animasi masuk hanya untuk judul utama */
+.judul_awal{
+    opacity: 0;
+    transform: translateY(-15px);
+}
+
+.judul_awal.dimuat{
+    animation: fadeInDown 1s ease-out 0.2s forwards;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.information{
+    margin: 0;
+}
+
+#konten_5{
+    width: 100%;
+    height: 105vh;
+    background-color: #1C1C1C;
+   
+}
+.konten5{
+    padding: 4rem 2rem;
+    max-width: 600px;
+    margin-left: 0;
+}
+
+.detail,
+.informasi{
+    margin-top: 3rem;
+    padding: 0;
+    color: white;
+    font-size: 2.5rem;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+
+.detail{
+    position: relative;
+    top: 50px;
+}
+
+.foto5{
+    margin-bottom: 0;
+     top: -250px;
+     margin-left: 1000px;
+     position: relative;
+}
+
+@media (max-width: 468px) {
+    .kontenIsi4 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .katakata h1 {
+        font-size: 28px;
+    }
+
+    .terms li {
+        font-size: 14px;
+    }
+
+    .gambar4 {
+        display: none;
+    }
+}
+
+.subjudul{
+    color: white;
+    text-align: left;
+    font-size: 1.5rem;
+    line-height: 1.6;
+    margin-top: 1.5rem;
+    max-width: 500px;
+}
+.katakata {
+    flex: 1;
+}
+
+.kataClass {
+    color: #aaa;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.katakata h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* List */
+.terms {
+    list-style: none;
+    padding: 0;
+}
+
+.terms li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.foto5{
+    width: 350px;
+    height: 350px;
+    border-radius: 190px;
+    background-color: white;
+    
+}
+/* 
+.namajudul span{
+    color: white;
+    font-size: 700px;
+} */
+        .card { 
+            border: 1px solid #ccc; 
+            padding: 15px; 
+            margin-bottom: 15px; 
+            display: flex; 
+            gap: 15px; 
+            background: #f9f9f9; }
+
+        .card img { 
+            width: 150px; 
+            height: 150px; 
+            object-fit: cover; 
+        }
+        .input { 
+            width: 100%; 
+            margin-bottom: 10px; 
+            padding: 8px; 
+            box-sizing: border-box; 
+        }
+
+        .tombol { 
+            background: #4CAF50; 
+            color: white; 
+            border: none; 
+            padding: 8px 15px; 
+            cursor: pointer; 
+        }
+        .tombol-merah { 
+            background: #f44336; 
+            color: white; 
+            text-decoration: none; 
+            padding: 5px 10px; 
+            display: inline-block; 
+            margin-top: 10px; 
+        }
+        .gallery-grid { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 15px; 
+        }
+        .gallery-item { 
+            border: 1px solid #ddd; 
+            padding: 10px; 
+            text-align: center; 
+            background: white; 
+        }
+        hr { 
+            margin: 30px 0; 
+        }
+
+        footer {
+    background: #0f0f0f;
+    color: white;
+    padding: 40px 20px;
+}
+
+.containerFooter {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Maps */
+.footer-maps iframe {
+    width: 500px;
+    height: 100px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* Sosial Media */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+    margin-bottom: 15px;
+}
+
+.footer-social img {
+    width: 40px;
+    height: 40px;
+    transition: 0.3s;
+}
+
+/* Hover efek */
+.footer-social img:hover {
+    transform: scale(1.2);
+}
+
+/* Text */
+.footer-text {
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .footer-maps iframe {
+        height: 200px;
+    }
+
+    .footer-social img {
+        width: 35px;
+        height: 35px;
+    }
+}

@@ -1,1 +1,1 @@
-# WebLokal
+# Potensi-Lokal

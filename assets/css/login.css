@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+.content-kanan{
+    width: 70%;
+    height: calc(120vh - 100px);
+    background-color: #0B0909;
+}
+
+.container{
+    display:flex;
+}
+.gambarKiri{
+    width: 100%;
+    height: calc(120vh - 100px);
+}
+
+.subJudul{
+    text-align: center;
+}
+
+.judul{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+form{
+    display: flex;
+    flex-direction: column; /* kebawah*/
+    gap: 3rem;
+    padding-top: 150px;
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.SudahLogin a{
+    color: white;
+    text-decoration: none;
+    font-weight: bolder;
+}
+
+.SudahLogin{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.input{
+    width: 100%;
+    padding: 0.9rem 1rem;
+    border: 1px solid #555;
+    border-radius: 8px;
+    background-color: #121212;
+    color: #fff;
+}
+.tombol{
+    padding: 0.9rem 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #f5f5f5;
+    color: #000;
+    cursor: pointer;
+}
+
+#submitTombol{
+    color: black;
+    text-decoration: none;
+}
